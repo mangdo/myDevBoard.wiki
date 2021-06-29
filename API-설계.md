@@ -48,36 +48,4 @@
     <td> 수정 성공한 게시글의 id </td>
   </tr>
 
-  <tr>
-    <td>목록 페이지</td>
-    <td>GET</td>
-    <td>/</td>
-    <td>  </td>
-    <td> index.html </td>
-  </tr>
-
-  <tr>
-    <td>등록 페이지</td>
-    <td>GET</td>
-    <td>/posts/register</td>
-    <td>  </td>
-    <td> register.html </td>
-  </tr>
-
-  <tr>
-    <td>조회 페이지</td>
-    <td>GET</td>
-    <td>/posts/detail</td>
-    <td>  </td>
-    <td> detail.html </td>
-  </tr>
-
-  <tr>
-    <td>수정 페이지 (선택사항) </td>
-    <td>GET</td>
-    <td>/posts/update</td>
-    <td>  </td>
-    <td> update.html </td>
-  </tr>
-
 </table>
